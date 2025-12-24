@@ -1,7 +1,7 @@
 Hyperledger Indy
 ================
 
-.. image:: https://raw.githubusercontent.com/hyperledger/indy-node/master/collateral/logos/indy-logo.png
+.. image:: https://raw.githubusercontent.com/hyperledger-indy/indy-node/master/collateral/logos/indy-logo.png
 
 Hyperledger Indy provides tools, libraries, and reusable components for providing digital identities rooted on blockchains or other distributed ledgers so that they are interoperable across administrative domains, applications, and any other silo.
 
@@ -21,18 +21,18 @@ Our Repositories
 
 * Distributed Ledger:
 
-    * `indy-node <https://github.com/hyperledger/indy-node>`_
-    * `indy-plenum <https://github.com/hyperledger/indy-plenum>`_
+    * `indy-node <https://github.com/hyperledger-indy/indy-node>`_
+    * `indy-plenum <https://github.com/hyperledger-indy/indy-plenum>`_
 
 * Client Tools:
 
-    * DEPRECATED: `indy-sdk <https://github.com/hyperledger/indy-sdk>`_
+    * DEPRECATED: `indy-sdk <https://github.com/hyperledger-indy/indy-sdk>`_
         * Use the so-called Shared Libraries instead:
-            * `Indy VDR ledger interface/client <https://github.com/hyperledger/indy-vdr>`_
+            * `Indy VDR ledger interface/client <https://github.com/hyperledger-indy/indy-vdr>`_
             * `Aries Askar secure storage <https://github.com/hyperledger/aries-askar>`_
             * `Hyperledger AnonCreds Verifiable Credentials implementation <https://github.com/hyperledger/anoncreds-rs>`_
-            * `Indy CLI <https://github.com/hyperledger/indy-cli-rs>`_
-    * DEPRECATED: `indy-agent <https://github.com/hyperledger/indy-agent>`_
+            * `Indy CLI <https://github.com/hyperledger-indy/indy-cli-rs>`_
+    * DEPRECATED: `indy-agent <https://github.com/hyperledger-indy/indy-agent>`_
         * Use one of the Hyperledger Aries Frameworks:
             * `Aries Cloud Agent Python <https://aca-py.org>`_
             * `Credo (formerly Aries Framework JavaScript) <https://credo.js.org>`_
@@ -40,10 +40,10 @@ Our Repositories
 
 * Shared Components:
 
-    * `indy-hipe <https://github.com/hyperledger/indy-hipe>`_
-    * DEPRECATED: `indy-crypto <https://github.com/hyperledger/indy-crypto>`_
+    * `indy-hipe <https://github.com/hyperledger-indy/indy-hipe>`_
+    * DEPRECATED: `indy-crypto <https://github.com/hyperledger-indy/indy-crypto>`_
         * Replaced by:
-            * `Indy BLS Signatures <https://github.com/hyperledger/indy-blssignatures-rs>`_
+            * `Indy BLS Signatures <https://github.com/hyperledger-indy/indy-blssignatures-rs>`_
             * `Hyperledger AnonCreds CL Signatures <https://github.com/hyperledger/anoncreds-clsignatures-rs>`_
 
 .. toctree:: 
